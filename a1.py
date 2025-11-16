@@ -39,7 +39,7 @@ def caption_single_image():
 
     # 4.7. Display results
     print(f"Image: {image_source}")
-    print(f"Cption:{caption}")
+    print(f"Caption:{caption}")
 
 # 5. Main entry point
 def main():
